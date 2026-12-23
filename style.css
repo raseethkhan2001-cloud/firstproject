@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+     background-image: 
+      linear-gradient(to left,
+         rgb(126, 122, 122) 15%,
+         rgba(182, 177, 177, 0.664) 40%,
+         rgba(228, 221, 221, 0.411) 55%,
+         transparent 100%),
+    url(./assets/images/main.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.head{
+    font-size: 10px;
+    position: absolute;
+    left: 200px;
+    color: white;
+     text-transform: capitalize;
+}
+.menu{
+    position: absolute;
+    left: 400px;
+}
+.menu ul{
+    font-weight: bold;
+    list-style: none;
+}
+.menu ul li{
+    text-transform: capitalize;
+display: inline-block;
+margin-left: 80px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    opacity: 0.8;
+}
+.menu ul li a:hover{
+    opacity: 1;
+}
+
+   
