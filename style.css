@@ -22,12 +22,14 @@
     font-size: 10px;
     position: absolute;
     left: 200px;
+    top: 15px;
     color: white;
      text-transform: capitalize;
 }
 .menu{
     position: absolute;
     left: 400px;
+    top: 15px;
 }
 .menu ul{
     font-weight: bold;
@@ -46,5 +48,121 @@ margin-left: 80px;
 .menu ul li a:hover{
     opacity: 1;
 }
+.header{
+    position: absolute;
+    right: 100px;
+    top: 150px;
+}
+.header h1{
+    font-size: 20px;
+    color: yellow;
+     font-family: "Momo Signature", cursive;
+     text-transform: capitalize;
+     font-weight: bold;
+}
+.header h2{
+    font-size: 170px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    background-image: url(./assets/images/friends.jpg);
+    background-clip: text;
+    color: transparent;
+    text-transform: capitalize;
+}
+.header h3{
+     font-size: 20px;
+    color: yellow;
+     font-family: "Momo Signature", cursive;
+     text-transform: capitalize;
+     font-weight: bold;
+}
+.container p{
+   font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    width: 50%;
+    position: absolute;
+    right: 160px;
+    bottom: 150px;
+    text-transform: capitalize;
+}
+.but{
+    position: absolute;
+    bottom: 60px;
+    right: 600px;
+}
+.btn1{
+    height: 25px;
+    width: 180px;
+    background-image: linear-gradient(yellow,gold);
+    border: none;
+    border-radius: 40px;
+    font-weight: bold;
+     right: 600px;
+     text-transform: capitalize;
+     margin-left: 10px;
+}
+.btn2{
+      height: 25px;
+    width: 150px;
+    background-color:transparent;
+    border: 2px solid gold;
+    border-radius: 40px;
+    font-weight: bold;   
+    color: white;
+    margin-left: 60px;
+     text-transform: capitalize;
+}
+.btn1 i{
+   margin-left: 10px;
+}
+.btn1:hover{
+    background-image: linear-gradient(gold,yellow);
+    cursor: pointer;
+}
+.btn2:hover{
+    background-image: linear-gradient(blue,darkblue);
+    border: none;
+    cursor: pointer;
+}
+.search {
+    position: absolute;
+    right: 300px;
+    color: white;
+    opacity: 0.8;
+    top: 15px;
+}
+.search:hover{
+    opacity: 1;
+}
+.butt{
+   position: absolute;
+   right: 100px;
+   top: 15px;
+}
+.butt button{
+     height: 20px;
+    width: 160px;
+    background-image: linear-gradient(yellow,gold);
+    border: none;
+    border-radius: 40px;
+    font-weight: bold;
+     right: 600px;
+     text-transform: capitalize;
+     margin-left: 10px;
+     margin-left: 20px;
+}
+.butt i{
+ margin-left: 10px;
+}
+.butt button:hover{
+     background-image: linear-gradient(gold,yellow);
+    cursor: pointer;
+}
+.container img{
+    font-size: 30px;
+}
+
+
 
    
