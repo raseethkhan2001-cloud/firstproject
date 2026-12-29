@@ -51,7 +51,7 @@ margin-left: 80px;
 .header{
     position: absolute;
     right: 100px;
-    top: 150px;
+    top: 100px;
 }
 .header h1{
     font-size: 20px;
@@ -83,12 +83,12 @@ margin-left: 80px;
     width: 50%;
     position: absolute;
     right: 160px;
-    bottom: 150px;
+    bottom: 200px;
     text-transform: capitalize;
 }
 .but{
     position: absolute;
-    bottom: 60px;
+    bottom: 140px;
     right: 600px;
 }
 .btn1{
@@ -131,13 +131,14 @@ margin-left: 80px;
     color: white;
     opacity: 0.8;
     top: 15px;
+    font-size: 20px;
 }
 .search:hover{
     opacity: 1;
 }
 .butt{
    position: absolute;
-   right: 100px;
+   right: 80px;
    top: 15px;
 }
 .butt button{
@@ -149,8 +150,7 @@ margin-left: 80px;
     font-weight: bold;
      right: 600px;
      text-transform: capitalize;
-     margin-left: 10px;
-     margin-left: 20px;
+    
 }
 .butt i{
  margin-left: 10px;
@@ -160,7 +160,145 @@ margin-left: 80px;
     cursor: pointer;
 }
 .container img{
-    font-size: 30px;
+    height: 120px;
+    width: 120px;
+    position: absolute;
+    left: 40px;
+    top: -15px;
+}
+.boxa{
+    height: 200px;
+    width: 80%;
+  border: 2px solid white;
+  position: absolute;
+    bottom: -100px;
+    border-radius: 30px;
+    left: 150px;
+}
+.box1{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px yellow;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}
+.box1 h1{
+    margin-left: 130px;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: -20px;
+     color: white;
+}
+.box1 i{
+    font-size: 50px;
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    color: yellow;
+    
+}.boxa h2{
+   font-size: 15px;
+   margin-left: 180px;
+   margin-top: 90px;
+}
+.box2{
+      height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px yellow;
+    position: absolute;
+    left: 380px;
+    top: 50px;
+}
+.box2 i{
+     font-size: 50px;
+    margin-left: 20px;
+    margin-top: 25px;
+    color: yellow;
+}
+.boxa h3{
+     font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    left: 510px;
+    bottom: 120px;
+     color: white;
+}
+.boxa h4{
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    left: 510px;
+    bottom: 70px;
+}
+.box3{
+     height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px yellow;
+    position: absolute;
+    left: 690px;
+    top: 50px;
+}
+.box3 i{
+    font-size: 50px;
+    margin-left: 20px;
+    margin-top: 25px;
+    color: yellow;
+}
+.boxa h5{
+      font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    right: 430px;
+    bottom: 120px;
+     color: white;
+}
+.boxa h6{
+     font-size: 15px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    right: 380px;
+    bottom: 70px;
+}
+.box4{
+     height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px yellow;
+    position: absolute;
+    right: 220px;
+    top: 50px;
+}
+.box4 i{
+     font-size: 50px;
+    margin-left: 20px;
+    margin-top: 25px;
+    color: yellow;
+}
+.boxa h7{
+      font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    right: 110px;
+    bottom: 120px;
+    color: white;
+}
+.boxa h8{
+     font-size: 15px;
+    font-weight: bold;
+    text-transform: capitalize;
+    position: absolute;
+    right: 80px;
+    bottom: 70px;
 }
 
 
