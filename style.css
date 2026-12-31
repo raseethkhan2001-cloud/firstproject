@@ -300,6 +300,189 @@ margin-left: 80px;
     right: 80px;
     bottom: 70px;
 }
+.container3{
+      height: 40vh;
+    width: 100%;
+    position: relative;
+    background-image: url(./assets/images/beach.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+.thala{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    position: absolute;
+    left: 130px;
+    top: 130px;
+}
+.thala h1{
+     font-size: 20px;
+    color: yellow;
+    text-transform: capitalize;
+}
+.thala h2{
+    font-size: 70px;
+    color: white;
+    background-image: linear-gradient(Green,white);
+    background-clip: text;
+    color: transparent;
+}
+.thala p{
+     text-align: justify;
+    color: white;
+    margin-top: 20px;
+    margin-left: 10px;
+    text-transform: capitalize;
+    width: 50%;
+}
+.thala button{
+    margin-top: 20px;
+    height: 20px;
+    width: 170px;
+    border: none;
+    border-radius: 30px;
+    background-image: linear-gradient(yellow,gold);
+    text-transform: capitalize;
+    margin-left: 10px;
+    font-weight: bold;
+}
+.thala i{
+    margin-left: 10px;
+}
+.thala button:hover i{
+    cursor: pointer;
+    background-image: linear-gradient(gold,yellow);
+}
+.boxB{
+
+    position:relative;
+}
+
+.box5{
+      height: 220px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+     box-shadow: 0 0 20px;
+     text-transform: capitalize;
+     position: absolute;
+     left: 830PX;
+     top: 120PX;
+}
+.box5 img{
+     height: 170px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.box5 button{
+    border: none;
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    background-image: linear-gradient(yellow,gold);
+    margin-left: 25px;
+}
+.box6{
+      height: 220px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+     box-shadow: 0 0 20px;
+     text-transform: capitalize;
+     position: absolute;
+     right: 440PX;
+      top: 120PX;
+}
+.box6 img{
+     height: 170px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.box6 button{
+     border: none;
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    background-image: linear-gradient(yellow,gold);
+    margin-left: 60px;
+}
+.box7{
+       height: 220px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+     box-shadow: 0 0 20px;
+     text-transform: capitalize;
+      top: 120PX;
+      position: absolute;
+      right: 230PX;
+}
+.box7 img{
+      height: 170px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.box7 button{
+       border: none;
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    background-image: linear-gradient(yellow,gold);
+    margin-left: 30px;
+}
+.box8{
+     height: 220px;
+    width: 180px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: white;
+    font-weight: bold;
+    font-size: 20px;
+     box-shadow: 0 0 20px;
+     text-transform: capitalize;
+     position: absolute;
+      top: 120PX;
+      right: 20PX;
+}
+.box8 img{
+     height: 170px;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.box8 button{
+       border: none;
+    border-radius: 50%;
+    height: 25px;
+    width: 25px;
+    background-image: linear-gradient(yellow,gold);
+    margin-left: 30px;
+}
 
 
 
