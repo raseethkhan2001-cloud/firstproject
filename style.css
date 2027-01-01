@@ -713,4 +713,101 @@ margin-left: 80px;
     font-weight: bold;
     width: 50%;
 }
-   
+   .four{
+    position: absolute;
+    right: 300px;
+    display:inline-flex;
+    gap: 350px;
+    top: 180px;
+   }
+   .box13 i{
+    font-size: 60px;
+    color: yellow;
+   }
+   .box13 h1{
+    font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+     margin-left: 120px;
+     margin-top: -80px;
+   }
+   .box13 h2{
+     font-size: 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: 120px;
+    margin-top: 15px;
+   }
+   .box14 i{
+    font-size: 60px;
+    color: yellow;
+   }
+   .box14 h1{
+     font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+     margin-left: 120px;
+     margin-top: -80px;
+   }
+   .box14 h2{
+     font-size: 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: 120px;
+    margin-top: 15px;
+   }
+   .four2{
+     position: absolute;
+    right: 300px;
+    display:inline-flex;
+    gap: 350px;
+    bottom: 25px;
+    
+   }
+   .four2 i{
+     font-size: 60px;
+    color: yellow;
+   }
+   .box15 h1{
+    font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+     margin-left: 120px;
+     margin-top: -70px;
+    
+   }
+   .box15 h2{
+     font-size: 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: 120px;
+    margin-top: 15px;
+   }
+.box16 h1{
+     font-size: 20px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+     margin-left: 120px;
+     margin-top: -70px;
+}
+.box16 h2{
+     font-size: 10px;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left: 120px;
+    margin-top: 15px;
+}
+.container6{
+     height: 40vh;
+    width: 100%;
+    display: flex;
+    position: relative;
+}
